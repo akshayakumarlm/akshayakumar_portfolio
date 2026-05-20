@@ -1,7 +1,9 @@
+import { Hero } from "@/components/ui/hero";
+
 export default function Home(){
   return (
     <main>
-      <h1>Coming Soon!</h1>
+      <Hero />
     </main>
   )
 }
